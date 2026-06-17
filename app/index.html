@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoja de Vida - Jhosselin Naula</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#fef6fb,#f5f3ff,#eef7ff);
+    padding:40px;
+    color:#444;
+}
+
+.contenedor{
+    max-width:1000px;
+    margin:auto;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    display:grid;
+    grid-template-columns:300px 1fr;
+}
+
+.sidebar{
+    background:linear-gradient(180deg,#d8b4fe,#c4b5fd,#bfdbfe);
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+
+.sidebar img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid rgba(255,255,255,0.8);
+    margin-bottom:20px;
+}
+
+.sidebar h1{
+    font-size:1.8rem;
+    margin-bottom:10px;
+}
+
+.sidebar p{
+    margin:8px 0;
+    font-size:0.95rem;
+}
+
+.seccion-contacto{
+    margin-top:30px;
+    text-align:left;
+}
+
+.seccion-contacto h3{
+    margin-bottom:10px;
+    border-bottom:2px solid rgba(255,255,255,0.4);
+    padding-bottom:5px;
+}
+
+.main{
+    padding:35px;
+}
+
+.card{
+    background:#fafaff;
+    border-left:6px solid #c4b5fd;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+}
+
+.card h2{
+    color:#7c3aed;
+    margin-bottom:10px;
+}
+
+.card p,
+.card li{
+    line-height:1.7;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.habilidad{
+    display:inline-block;
+    background:#ede9fe;
+    color:#6d28d9;
+    padding:8px 14px;
+    margin:5px;
+    border-radius:20px;
+    font-size:0.9rem;
+    font-weight:600;
+}
+
+@media(max-width:768px){
+    .contenedor{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="sidebar">
+
+        <img src="https://scontent.fuio13-1.fna.fbcdn.net/v/t39.30808-6/441552414_7784668164982157_9083273310152011707_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=103&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeGJCc0bbwLGo1B3GGDqhd0XKVX4wkxBLuQpVfjCTEEu5Mj7OVf01atGvcM41fNtiI96-9o-Z0jga75fmMcDpoNx&_nc_ohc=Oa52QEfDlwcQ7kNvwGnk0hc&_nc_oc=Adq5tNCKfu3FtPjjkBphTOugzx7xHqb1hGLja6Pa2Q1C89nAWrXbpidFRQ25hLcKHvs&_nc_zt=23&_nc_ht=scontent.fuio13-1.fna&_nc_gid=Mpnl8cr2mC_keyI32NrwXg&_nc_ss=7b2a8&oh=00_Af8XVebnSwXGdpdhpCRm2Fzp7ms1dtNrpbrWvEobKM49VQ&oe=6A38E05F" alt="Foto de perfil">
+
+        <h1>Jhosselin Britani Naula Charco</h1>
+
+        <p>💻 Estudiante de Desarrollo de Software</p>
+
+        <div class="seccion-contacto">
+            <h3>Contacto</h3>
+            <p>📧 jhosselin24jn@hotmail.com</p>
+            <p>📱 0999866189</p>
+        </div>
+
+    </div>
+
+    <div class="main">
+
+        <div class="card">
+            <h2>🌸 Sobre mí</h2>
+            <p>
+                Soy estudiante de Tecnología Superior en Desarrollo de Software,
+                apasionada por la tecnología y el desarrollo de soluciones
+                innovadoras. Poseo conocimientos en programación,
+                bases de datos y desarrollo web. Me caracterizo por mi
+                responsabilidad, capacidad de aprendizaje y trabajo en equipo.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🎓 Educación</h2>
+            <ul>
+                <li><strong>Escuela Politécnica Nacional</strong> - Tecnología Superior en Desarrollo de Software (Actualidad)</li>
+                <li><strong>Unidad Educativa Sagrado Corazón de Jesús "Bethlemitas"</strong></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🚀 Habilidades Técnicas</h2>
+
+            <span class="habilidad">Java</span>
+            <span class="habilidad">C++</span>
+            <span class="habilidad">Python</span>
+            <span class="habilidad">JavaScript</span>
+            <span class="habilidad">MySQL</span>
+            <span class="habilidad">PostgreSQL</span>
+            <span class="habilidad">MongoDB</span>
+            <span class="habilidad">Flutter</span>
+            <span class="habilidad">HTML</span>
+            <span class="habilidad">CSS</span>
+            <span class="habilidad">SQL</span>
+            <span class="habilidad">Desarrollo Web</span>
+
+        </div>
+
+        <div class="card">
+            <h2>🌎 Idiomas</h2>
+            <ul>
+                <li>Español: Nativo</li>
+                <li>Inglés: Intermedio</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
